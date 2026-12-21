@@ -1,23 +1,23 @@
-const lessonTitle = "Lesson 00";
-const currentVideoId = "vDAU4iSe7bo";
+const lessonTitle = "Lesson 62";
+const currentVideoId = "D9RaLPJU9Q0";
 
 const timeRanges = [
-   { start: 0, end: 109 },
-  { start: 109, end: 153 },
-  { start: 153, end: 260 },
-  { start: 260, end: 315 },
-  { start: 315, end: 430 },
-  { start: 430, end: 475 },
-  { start: 481, end: 649 },
-  { start: 656, end: 717 },
-  { start: 725, end: 736 },
-  { start: 736, end: 750 },
-  { start: 750, end: 762 },
-  { start: 762, end: 779 },
-  { start: 779, end: 796 },
-  { start: 796, end: 811 },
-  { start: 811, end: 827 },
-  { start: 827, end: 9999 },
+   { start: 9, end: 114 },
+  { start: 121, end: 158 },
+  { start: 164, end: 264 },
+  { start: 279, end: 319 },
+  { start: 326, end: 433 },
+  { start: 442, end: 479 },
+  { start: 481, end: 479 },
+  { start: 479, end: 99999 },
+  { start: 725, end: 99999 },
+  { start: 736, end: 99999 },
+  { start: 750, end: 99999 },
+  { start: 762, end: 79999979 },
+  { start: 779, end: 99999 },
+  { start: 796, end: 99999 },
+  { start: 811, end: 99999 },
+  { start: 827, end: 99999 },
 
 ];
 
