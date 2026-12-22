@@ -1,56 +1,53 @@
 const lessonTitle = "Lesson 106";
-const currentVideoId = "IJZhKDo_POE";
+const currentVideoId = "SIGF_OHiHWQ";
 
 const timeRanges = [
-  { start: 0, end: 78 }, //Practice
-  { start: 78, end: 178 }, //2
-  { start: 178, end: 312 }, 
-  { start: 316, end: 404 }, //Change into
-  { start: 411, end: 534 }, //Practice
-  { start: 538, end: 619 }, //Change
-  { start: 624, end: 747 }, //Practice
-  { start: 747 + 5, end: 844 }, //Answer Into - or +
-  { start: 918, end: 982 }, //Practice aqui
-  { start: 982, end: 1016 }, //Practice aqui
-  { start: 1016, end: 99999 },
-  { start: 1472, end: 99999 },
-  { start: 1472, end: 999999 }
-
+  { start: 0, end: 86 }, //Practice
+  { start: 98, end: 181 }, //2
+  { start: 185, end: 324 }, 
+  { start: 327, end: 413 }, //Change into
+  { start: 413, end: 540 }, //Practice
+  { start: 543, end: 630 }, //Change
+  { start: 634, end: 760 }, //Practice
+  { start: 765, end: 860 }, //Answer Into - or +
+  { start: 895, end: 943 }, //Practice aqui
+  { start: 943, end: 995 }
 ];
 
 const lessonCards = [
+
 {
   "title": "Fluency in Pairs",
   "columns": [
     [
-      ["<strong>Did you go to his birthday party?</strong>", ""],
-      ["<strong>No, I didn't. I didn't go to his birthday party.</strong>", ""],
-      ["<strong>That's too bad that you didn't go to his birthday party.</strong>", ""],
+      ["<strong>Didn't you arrive late for the show?</strong>", ""],
+      ["<strong>No, I didn't. Thank goodness I didn't arrive late for the show.</strong>", ""],
+      ["<strong>I'm glad to hear that you didn't arrive late.</strong>", ""],
       ["", " "],
 
-      ["Did you get to see her speech?", ""],
-      ["{{No, I didn't. I didn't get to see her speech.}}", ""],
-      ["{{That's too bad that you didn't get to see her speech.}}", ""],
+      ["Didn't you have to pay extra because you checked out late?", ""],
+      ["{{No, I didn't. Thank goodness I didn't have to pay extra because I checked out late.}}", ""],
+      ["{{I'm glad to hear that you didn't have to pay extra.}}", ""],
       ["", " "],
 
-      ["Did you travel abroad this year?", ""],
-      ["{{No, I didn't. I didn't travel abroad this year.}}", ""],
-      ["{{That's too bad that you didn't travel abroad this year.}}", ""],
+      ["Didn't you miss the flight because of the traffic?", ""],
+      ["{{No, I didn't. Thank goodness I didn't miss the flight because of the traffic.}}", ""],
+      ["{{I'm glad to hear that you didn't miss the flight.}}", ""],
       ["", " "],
 
-      ["Did you get the student visa?", ""],
-      ["{{No, I didn't. I didn't get the student visa.}}", ""],
-      ["{{That's too bad that you didn't get the student visa.}}", ""],
+      ["Didn't you get sick because of the cold weather?", ""],
+      ["{{No, I didn't. Thank goodness I didn't get sick because of the cold weather.}}", ""],
+      ["{{I'm glad to hear that you didn't get sick.}}", ""],
       ["", " "],
 
-      ["Did he get a raise this year?", ""],
-      ["{{No, he didn't. He didn't get a raise this year.}}", ""],
-      ["{{That's too bad that he didn't get a raise this year.}}", ""],
+      ["Didn't you have to pay more for your insurance?", ""],
+      ["{{No, I didn't. Thank goodness I didn't have to pay more for my insurance.}}", ""],
+      ["{{I'm glad to hear that you didn't have to pay more.}}", ""],
       ["", " "],
 
-      ["Did they get engaged?", ""],
-      ["{{No, they didn't. They didn't get engaged.}}", ""],
-      ["{{That's too bad that they didn't get engaged.}}", ""]
+      ["Didn't you lose your iPod when you were running?", ""],
+      ["{{No, I didn't. Thank goodness I didn't lose my iPod when I was running.}}", ""],
+      ["{{I'm glad to hear that you didn't lose your iPod.}}", ""]
     ]
   ]
 },
@@ -58,34 +55,34 @@ const lessonCards = [
   "title": "Fluency in Pairs",
   "columns": [
     [
-      ["<strong>Did he tell you what happened?</strong>", ""],
-      ["<strong>No, he didn't. He didn't tell me what happened.</strong>", ""],
-      ["<strong>To be honest, he didn't tell anyone what happened.</strong>", ""],
+      ["<strong>Do you know what happened to John?</strong> (sick today)", ""],
+      ["<strong>Sorry, I don't know what happened to him.</strong>", ""],
+      ["<strong>I've heard he's very sick today.</strong>", ""],
       ["", " "],
 
-      ["Did they tell you they got excited about the campaign?", ""],
-      ["{{No, they didn't. They didn't tell me they got excited about the campaign.}}", ""],
-      ["{{To be honest, they didn't tell anyone they got excited about the campaign.}}", ""],
+      ["Do you know why she isn't studying this semester? (lost her job)", ""],
+      ["{{Sorry, I don't know why she isn't studying this semester.}}", ""],
+      ["{{I've heard she lost her job.}}", ""],
       ["", " "],
 
-      ["Did she tell you what time the plane would land?", ""],
-      ["{{No, she didn't. She didn't tell me what time the plane would land.}}", ""],
-      ["{{To be honest, she didn't tell anyone what time the plane would land.}}", ""],
+      ["Do you know if he will be our new manager? (won't be)", ""],
+      ["{{Sorry, I don't know if he will be our new manager.}}", ""],
+      ["{{I've heard he won't be our new manager.}}", ""],
       ["", " "],
 
-      ["Did he tell you he was looking for a new job?", ""],
-      ["{{No, he didn't. He didn't tell me he was looking for a new job.}}", ""],
-      ["{{To be honest, he didn't tell anyone he was looking for a new job.}}", ""],
+      ["Do you know if they already opened their business? (will open it next week)", ""],
+      ["{{Sorry, I don't know if they already opened their business.}}", ""],
+      ["{{I've heard they will open it next week.}}", ""],
       ["", " "],
 
-      ["Did she tell you she applied for college in the States?", ""],
-      ["{{No, she didn't. She didn't tell me she applied for college in the States.}}", ""],
-      ["{{To be honest, she didn't tell anyone she applied for college in the States.}}", ""],
+      ["Do you know if there is a wireless internet connection here? (dial up connection)", ""],
+      ["{{Sorry, I don't know if there is a wireless internet connection here.}}", ""],
+      ["{{I've heard there is a dial-up connection here.}}", ""],
       ["", " "],
 
-      ["Did they tell you they were dating?", ""],
-      ["{{No, they didn't. They didn't tell me they were dating.}}", ""],
-      ["{{To be honest, they didn't tell anyone they were dating.}}", ""]
+      ["Do you know if she already left for China? (left yesterday)", ""],
+      ["{{Sorry, I don't know if she already left for China.}}", ""],
+      ["{{I've heard she left yesterday.}}", ""]
     ]
   ]
 },
@@ -133,25 +130,55 @@ const lessonCards = [
   },
 
 {
-  "title": "Listening & Comprehension - Body and mind",
-  "type": "listening",
+  "title": "Speak Right",
   "columns": [
     [
-      ["After you reach a certain age, do you {{stop eating}}?", "", 0, 0],
-      ["If you are 40 years old, do you still have to eat?", "", 0, 0],
-      ["Of course you do.", "", 0, 0],
-      ["You {{have to eat}} every day of your life to be healthy.", "", 0, 0],
-      ["Your body {{needs}} nutrients, minerals, and vitamins.", "", 0, 0],
-      ["The same way your body can't go without {{food}}, your mind also needs to receive knowledge to be healthy.", "", 0, 0],
-      ["You're never {{too old}} to learn.", "", 0, 0],
-      ["The best way to receive knowledge is by {{reading}}.", "", 0, 0],
-      ["You can know what is happening in your world if you stop and {{read the newspaper}} for a few minutes each day.", "", 0, 0],
-      ["You don't have to read every word or every line in the newspaper to know {{what's in it}}.", "", 0, 0],
-      ["Select topics that are more interesting to you.", "", 0, 0],
-      ["{{If you know}} how to read but don't read, you have no advantage over an individual who doesn't know how to read.", "", 0, 0]
+      ["look", "olhar"],
+      ["book", "livro"],
+      ["took", "pegou"],
+      ["hook", "gancho"],
+      ["cook", "cozinhar"],
+      ["foot", "pé"],
+      ["good", "bom"],
+      ["hood", "capuz"],
+      ["put", "colocar"],
+      ["bush", "arbusto"]
+    ],
+    [
+      ["soon", "em breve"],
+      ["noon", "meio-dia"],
+      ["moon", "lua"],
+      ["spoon", "colher"],
+      ["room", "quarto"],
+      ["broom", "vassoura"],
+      ["bloom", "florescer"],
+      ["balloon", "balão"],
+      ["tune", "melodia"],
+      ["June", "junho"]
     ]
   ]
 },
+{
+  "title": "Dialogue & Role Play - Studying Abroad",
+  "columns": [
+    [
+      ["<strong>Mary:</strong> I want to study in Australia.", "", 952, 954],
+      ["<strong>Beth:</strong> Really? Why do you want to study there?", "", 954, 957],
+      ["<strong>Mary:</strong> I love the culture and the people.", "", 957, 959],
+      ["<strong>Beth:</strong> Me too. I also love the accent there. When would you like to travel to Australia?", "", 959, 965],
+      ["<strong>Mary:</strong> I'd like to go now, but I think that I will go in two years.", "", 965, 970],
+      ["<strong>Beth:</strong> Two years? What will you do until then?", "", 969, 973],
+      ["<strong>Mary:</strong> I need to finish school and start saving money.", "", 973, 980],
+      ["I also want to decide which school to attend.", "", 973, 980],
+      ["<strong>Beth:</strong> I want to study in the States.", "", 980, 982],
+      ["<strong>Mary:</strong> What will you study?", "", 982, 984],
+      ["<strong>Beth:</strong> I like Business, but I think I will study Economy.", "", 984, 988],
+      ["<strong>Mary:</strong> Cool. I love Economy as well.", "", 988, 991],
+      ["<strong>Beth:</strong> I think I will have a lot of fun studying in the U.S.", "", 991, 995]
+    ]
+  ]
+},
+
 
 {
   title: "Listening & Answer",
